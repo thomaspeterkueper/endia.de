@@ -22,6 +22,9 @@ Rechtliche Baseline vor dem Launch (Entwurf, nicht verbindlich) in
 Rechtstexte und offene Punkte zu Minderjährigen in
 [`docs/pruefnotiz-rechtstexte-herkunft.md`](docs/pruefnotiz-rechtstexte-herkunft.md).
 
+Sun und der Weg des DaVaRu als literarische Grundlage (Entwurf, kein Romankanon) in
+[`docs/sun-und-davaru-literarische-grundlage.md`](docs/sun-und-davaru-literarische-grundlage.md).
+
 ## Cross-Repository-Anforderungen
 
 Änderungswünsche an andere Projekte werden nicht direkt committet, sondern als

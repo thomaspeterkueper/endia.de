@@ -1,7 +1,7 @@
 ---
 id: EXT-DAVARU-ENDIA-20261207-001
 title: "Sun und Davaru als literarische Grundlage autonomiefördernder KI"
-status: open
+status: done
 source: DAVARU
 target: ENDIA
 created: 2026-12-07
@@ -29,3 +29,12 @@ Geprüfter projektspezifischer Beitrag mit Quellenbezug und dokumentierten Grenz
 Grundlage (Entwurf): https://github.com/thomaspeterkueper/davaru.de/pull/1
 NOXIA: https://github.com/thomaspeterkueper/noxiagame/issues/1237
 HAC: https://github.com/thomaspeterkueper/overtime-archive.org/pull/242
+
+## Erledigt
+
+Status: done – 08.12.2026, Ökosystem-Kreislauf (Claude), Branch `claude/EXT-DAVARU-ENDIA-20261207-001`.
+
+## Umgesetzt
+
+- `docs/sun-und-davaru-literarische-grundlage.md` (Entwurf, kein Romankanon), im README verlinkt: Quellenlage, belegte Grundlage, Spannungen, Leitplanken für Szenen, Grenzen.
+- Kein Manuskript und kein Kanon geändert. Drei Autorenfragen (Vale, Täuschung, Sun und andere künstliche Persönlichkeiten) stehen dort als offen.
